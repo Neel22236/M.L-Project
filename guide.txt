@@ -1,0 +1,18 @@
+unsupervised models:-
+  first use preprocessing = unsup_prep.py
+  the models:- 
+  1)autoencoder.py
+  2)isolation_forest.py
+  3)kmeans_cluster.py
+
+Supervised models:- 
+  first use preprocessing = nf_pipeline.py
+  the models:- 
+  1)decision_tree.py
+  2)lightgbm_model.py
+  3)xgboost_model.py
+  4)logistc.py
+  5)random_forest.py
+  6)Soft.py
+
+  llm specail case :- llm_tuning_xgboost
